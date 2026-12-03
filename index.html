@@ -2394,7 +2394,7 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
         <div class="featured-person-name">Lovato</div>
         <div class="featured-person-tag">Mentorado RM Milhas &middot; Depoimento real</div>
       </div>
-    </article>    <article class="featured-testimonial reveal" aria-labelledby="evelyn-testimonial-title">
+    </article>    <article class="featured-testimonial reveal extra" aria-labelledby="evelyn-testimonial-title">
       <div class="featured-video-wrap">
         <video class="featured-video" controls playsinline preload="none"
           poster="assets/videos/evelyn-depoimento-poster.jpg"
@@ -2410,7 +2410,7 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
         <div class="featured-person-name">Evelyn</div>
         <div class="featured-person-tag">Mentorada RM Milhas &middot; Depoimento real</div>
       </div>
-    </article>    <article class="featured-testimonial featured-testimonial--reverse reveal" aria-labelledby="emily-jefferson-testimonial-title">
+    </article>    <article class="featured-testimonial featured-testimonial--reverse reveal extra" aria-labelledby="emily-jefferson-testimonial-title">
       <div class="featured-video-wrap">
         <video class="featured-video" controls playsinline preload="none"
           poster="assets/videos/emily-jefferson-depoimento-poster.jpg"
@@ -2427,7 +2427,8 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
         <div class="featured-person-tag">Mentorados RM Milhas &middot; Depoimento real</div>
       </div>
     </article></div>
-<div class="cases-grid">
+<div class="cases-more-wrap"><button type="button" class="prod-more" id="casesMore">Ver mais resultados</button></div>
+<div class="cases-grid extra">
       <div class="case-card reveal">
         <div class="case-header">
           <div class="case-mark">"</div>
@@ -2759,6 +2760,22 @@ tb.forEach(function(b){b.addEventListener('click',function(){tb.forEach(function
 mb.addEventListener('click',function(){all=true;r()});r()})();
 </script></section>
 
+<style>
+#cases:not(.show-more) .extra{display:none!important}
+#cases.show-more .cases-more-wrap{display:none}
+.cases-more-wrap{text-align:center;margin-top:1.5rem}
+@media(max-width:800px){
+ #metodo .steps-sidebar p,#metodo .step-body p{display:none}
+ #metodo .step{padding-top:.6rem;padding-bottom:.6rem}
+ .prod-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+ .prod-card{padding:1rem .6rem}
+ .prod-card h3{font-size:1.1rem}
+ .prod-price{font-size:1.15rem}
+ .prod-note{display:none}
+ .products{padding:3.5rem 1rem}
+}
+</style>
+<script>document.getElementById('casesMore').addEventListener('click',function(){document.getElementById('cases').classList.add('show-more')});</script>
 <!-- ══ CTA ════════════════════════════════════════ -->
 <section class="cta-section" id="contato">
   <div class="cta-bg-ring"></div>
