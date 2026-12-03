@@ -20,10 +20,6 @@
     {
       "source": "/api/:path*",
       "destination": "https://rmmilhas-m7esoy93s-ronaldomds10-2746s-projects.vercel.app/api/:path*"
-    },
-    {
-      "source": "/assets/videos/:path*",
-      "destination": "https://rmmilhas-m7esoy93s-ronaldomds10-2746s-projects.vercel.app/assets/videos/:path*"
     }
   ]
 }
