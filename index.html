@@ -6,11 +6,11 @@
 <meta name="description" content="Mentoria individual de milhas, pontos e crédito com Ronaldo Macena. Aprenda a transformar seus pontos em passagens, hotéis e experiências reais pagando menos.">
 <meta name="theme-color" content="#060609">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Milhas & Sonhos | Mentoria de Milhas e Crédito">
+<meta property="og:title" content="RM Milhas | Mentoria de Milhas e Crédito">
 <meta property="og:description" content="Estratégia personalizada para acumular pontos, escolher cartões melhores e emitir viagens com milhas.">
 <meta property="og:image" content="https://raw.githubusercontent.com/ronaldomds10-bot/Sitee-rm-milhas/main/foto.png">
 <meta name="twitter:card" content="summary_large_image">
-<title>Milhas & Sonhos | Mentoria de Milhas e Crédito</title>
+<title>RM Milhas | Mentoria de Milhas e Crédito</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
@@ -2261,7 +2261,13 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
 [hidden] { display: none !important; }
 @media(max-width: 800px) { .video-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); } .cases-grid { grid-template-columns: 1fr; } .cases-intro { grid-template-columns: 1fr; gap: .5rem; } }
 @media(max-width: 640px) { section { padding: 2.8rem 1.25rem; } .hero { padding: 7rem 1.25rem 2.8rem; } .hero-title { font-size: 3.1rem; } .hero-proof { gap: .4rem; } .hero-actions { gap: .7rem; } .video-gallery { gap: .65rem; } .featured-testimonial { padding: .7rem; } .featured-video { height: 220px; } .featured-testimonial h3 { font-size: 1.15rem; } .cta-section { padding: 3rem 1.25rem; } .sim-progress button { flex: 1; padding: .7rem .4rem; font-size: .72rem; } .sim-card { padding: 1rem; } }
-@media print { body.printing-report .sim-progress, body.printing-report .sim-step-controls { display:none !important; } }
+@media print { body.printing-report .sim-progress, body.printing-report .sim-step-controls, body.printing-report .sim-contact-card { display:none !important; } }
+.sim-premissas { margin-top: 1rem; font-size: .85rem; color: var(--cream-dim); }
+.sim-premissas summary { cursor: pointer; color: var(--gold); }
+.sim-premissas ul { margin: .6rem 0 .6rem 1.1rem; }
+.sim-premissas li { margin-bottom: .3rem; }
+.sim-premissas a, .sim-contact-card a { text-decoration: none; }
+.sim-contact-card { margin-top: 1.5rem; }
 </style>
 </head>
 <body>
@@ -2271,7 +2277,7 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
 <nav>
   <div class="nav-logo">
     <div class="nav-logo-line"></div>
-    Milhas & Sonhos
+    RM Milhas
   </div>
   <div class="nav-right">
     <a href="#sobre" class="nav-link">O Mentor</a>
@@ -2337,7 +2343,8 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
     </div>
 
     <div class="hero-actions">
-      <a href="#cases" class="btn-primary">Ver resultados reais</a>
+      <a href="https://wa.me/5511987569836?text=Quero%20conhecer%20a%20mentoria%20RM%20Milhas" class="btn-primary" target="_blank" rel="noopener noreferrer">Quero conhecer a mentoria</a>
+      <a href="#cases" class="btn-ghost">Ver resultados reais</a>
       <a href="#simulador" class="btn-ghost">Simular meus pontos</a>
     </div>
     <p class="hero-action-note">Mentoria individual · Simulação gratuita · Sem compromisso</p>
@@ -2517,28 +2524,26 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
         <span class="eyebrow-text">RM_MILHAS</span>
       </div>
       <h2 class="section-title" id="simulator-title">Simulador de <em>pontos</em></h2>
-      <p>Informe seus gastos atuais e veja uma proje&ccedil;&atilde;o simples do que eles podem representar em pontos, milhas e valor estimado ao longo de 12 meses.</p>
+      <p>Informe seus gastos atuais e veja uma proje&ccedil;&atilde;o simples do que eles podem representar em pontos, milhas e valor estimado ao longo de 12 meses. <strong>Sem cadastro:</strong> voc&ecirc; n&atilde;o precisa informar nome nem WhatsApp para simular.</p>
+      <details class="sim-premissas"><summary>Como este c&aacute;lculo funciona (premissas)</summary>
+        <ul>
+          <li>Cada real gasto vira pontos conforme a categoria (de &times;2 a &times;5), simulando o uso do cart&atilde;o certo em cada tipo de gasto.</li>
+          <li>Somamos 90% de b&ocirc;nus sobre o ac&uacute;mulo do ano, como acontece em transfer&ecirc;ncias bonificadas para programas de pontos.</li>
+          <li>Estimamos o valor a R$ 13,00 por 1.000 pontos, uma refer&ecirc;ncia de mercado.</li>
+          <li>As refer&ecirc;ncias de destinos consideram passagens de ida e volta em classe econ&ocirc;mica.</li>
+        </ul>
+        <p><strong>O resultado &eacute; uma proje&ccedil;&atilde;o com premissas m&eacute;dias</strong> &mdash; n&atilde;o &eacute; garantia de pontos, de economia nem de disponibilidade de passagens.</p>
+      </details>
     </div>
 
     <form class="simulator-shell reveal" id="pointsSimulatorForm" novalidate>
 <div class="sim-progress" aria-label="Etapas do simulador"><button type="button" data-sim-step="0" aria-current="step">1 · Seu perfil</button><button type="button" data-sim-step="1">2 · Gastos do dia a dia</button><button type="button" data-sim-step="2">3 · Contas fixas</button></div>
       <div class="sim-card sim-step-panel" data-step="0">
         <div class="sim-card-header">
-          <h3 class="sim-card-title">Identifica&ccedil;&atilde;o</h3>
+          <h3 class="sim-card-title">Seu perfil</h3>
+          <p class="sim-card-desc">Opcional &middot; deixe 0 se preferir &middot; nada &eacute; enviado sem voc&ecirc; pedir</p>
         </div>
         <div class="sim-grid">
-          <div class="sim-field">
-            <label for="sim-name">Nome completo *</label>
-            <div class="sim-input-wrap">
-              <input class="sim-input" id="sim-name" name="name" type="text" placeholder="Como devemos te chamar?" autocomplete="name" required>
-            </div>
-          </div>
-          <div class="sim-field">
-            <label for="sim-whatsapp">WhatsApp *</label>
-            <div class="sim-input-wrap">
-              <input class="sim-input" id="sim-whatsapp" name="whatsapp" type="tel" placeholder="(11) 99999-9999" autocomplete="tel" required>
-            </div>
-          </div>
           <div class="sim-field">
             <label for="sim-city">Cidade / Estado</label>
             <div class="sim-input-wrap">
@@ -2830,9 +2835,9 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
 
 <!-- ══ FOOTER ════════════════════════════════════ -->
 <footer>
-  <div class="footer-logo">✈ Milhas &amp; Sonhos</div>
-  <div class="footer-center">Ronaldo Macena · Mentoria exclusiva de milhas e crédito</div>
-  <div class="footer-right">© 2026 Milhas &amp; Sonhos</div>
+  <div class="footer-logo">✈ RM Milhas</div>
+  <div class="footer-center">Ronaldo Macena · Mentoria exclusiva de milhas e crédito<br><a href="/privacy" style="color:var(--gold);text-decoration:none;">Política de Privacidade</a> · <a href="/terms" style="color:var(--gold);text-decoration:none;">Termos de Serviço</a></div>
+  <div class="footer-right">© 2026 RM Milhas</div>
 </footer>
 
 <!-- ══ BOT WIDGET ══════════════════════════════════ -->
@@ -2925,9 +2930,11 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
         </div>
 
         <button class="popup-submit" onclick="submitSchedule()">
-          Confirmar agendamento
+          Solicitar horário
         </button>
 
+        <p class="popup-note">O envio &eacute; uma <strong>solicita&ccedil;&atilde;o</strong> &mdash; o hor&aacute;rio ser&aacute; combinado e confirmado com voc&ecirc; pelo Ronaldo.</p>
+        <p class="popup-note">Seus dados s&atilde;o usados apenas para responder a esta solicita&ccedil;&atilde;o &mdash; voc&ecirc; n&atilde;o entra em nenhuma lista de publicidade. Leia a <a href="/privacy" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Pol&iacute;tica de Privacidade</a>.</p>
         <p class="popup-note">Você também pode falar diretamente pelo <a href="https://wa.me/5511987569836" target="_blank" style="color:var(--gold);text-decoration:none;">WhatsApp</a></p>
       </div>
 
@@ -2938,8 +2945,8 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
             <polyline points="20 6 9 17 4 12"/>
           </svg>
         </div>
-        <h3>Solicitação enviada!</h3>
-        <p>Ronaldo receberá seu agendamento e entrará em contato em breve para confirmar o horário.</p>
+        <h3>Solicitação recebida!</h3>
+        <p>Ronaldo entrará em contato para combinar o melhor horário com você.</p>
         <p style="margin-top:.8rem;font-size:.8rem;color:var(--cream-faint);">Enquanto isso, siga <strong style="color:var(--gold);">@rm_milhas</strong> para dicas gratuitas.</p>
       </div>
     </div>
@@ -3121,8 +3128,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
     const variableBox = document.getElementById('variableExpenses');
     const fixedBox = document.getElementById('fixedExpenses');
     const form = document.getElementById('pointsSimulatorForm');
-    const whatsapp = document.getElementById('sim-whatsapp');
-    if (!variableBox || !fixedBox || !form || !whatsapp) return;
+    if (!variableBox || !fixedBox || !form) return;
 
     variableBox.innerHTML = EXPENSE_CATEGORIES.filter(c => c.type === 'variable').map(categoryInput).join('');
     fixedBox.innerHTML = EXPENSE_CATEGORIES.filter(c => c.type === 'fixed').map(categoryInput).join('');
@@ -3133,7 +3139,6 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
       input.addEventListener('blur', () => { input.value = formatMoneyInput(input.value); });
     });
 
-    whatsapp.addEventListener('input', () => { whatsapp.value = maskWhatsapp(whatsapp.value); });
     form.addEventListener('submit', handleSimulationSubmit);
   }
 
@@ -3181,11 +3186,12 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
       const input = document.querySelector(`[data-category-id="${category.id}"]`);
       return { id: category.id, name: decodeHtml(category.name), type: category.type, multiplier: category.multiplier, amount: parseMoney(input ? input.value : 0) };
     });
+    const fieldValue = id => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
     return {
-      name: document.getElementById('sim-name').value.trim(),
-      whatsapp: document.getElementById('sim-whatsapp').value.trim(),
-      city: document.getElementById('sim-city').value.trim(),
-      monthlyIncome: parseMoney(document.getElementById('sim-income').value),
+      name: fieldValue('simc-name'),
+      whatsapp: fieldValue('simc-whatsapp'),
+      city: fieldValue('sim-city'),
+      monthlyIncome: parseMoney(fieldValue('sim-income')),
       expenses
     };
   }
@@ -3215,26 +3221,45 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
     const error = document.getElementById('simError');
     const submitButton = event.currentTarget.querySelector('[type="submit"]');
     const data = getSimulationData();
-    if (!data.name || !data.whatsapp) {
-      error.innerHTML = 'Preencha os campos obrigat&oacute;rios';
+    currentSimulation = calculateSimulation(data);
+    if (!currentSimulation.monthlyPoints) {
+      error.textContent = 'Informe ao menos um gasto para ver a projeção.';
       return;
     }
     error.textContent = '';
-    currentSimulation = calculateSimulation(data);
     renderSimulation(currentSimulation);
     document.getElementById('simResult').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    submitButton.disabled = true;
+    submitButton.disabled = false;
+  }
+
+  async function submitSimContact() {
+    if (!currentSimulation) return;
+    const btn = document.getElementById('simc-submit');
+    const status = document.getElementById('simc-status');
+    const name = document.getElementById('simc-name').value.trim();
+    const whatsapp = document.getElementById('simc-whatsapp').value.trim();
+    if (!name || !whatsapp) {
+      status.textContent = 'Preencha nome e WhatsApp para receber a orientação.';
+      return;
+    }
+    btn.disabled = true;
+    btn.style.opacity = '.7';
+    status.textContent = 'Enviando...';
     try {
       const saved = await postToApi('/api/simulations', {
         ...currentSimulation,
+        name,
+        whatsapp,
         expenses: currentSimulation.allExpenses
       });
       currentSimulation.id = saved.id;
+      status.textContent = 'Recebido! Ronaldo entrará em contato pelo WhatsApp para orientar você sobre o seu resultado.';
+      btn.style.display = 'none';
     } catch (saveError) {
       console.error('Erro ao salvar simulação:', saveError);
-      error.textContent = 'Seu resultado foi gerado, mas não foi possível registrá-lo. Tente novamente em instantes.';
-    } finally {
-      submitButton.disabled = false;
+      status.textContent = 'Não foi possível registrar agora. Tente de novo ou chame direto no WhatsApp.';
+      btn.disabled = false;
+      btn.style.opacity = '1';
     }
   }
 
@@ -3258,8 +3283,8 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
           <div>
             <span class="eyebrow-text">RM_MILHAS</span>
             <h3>Seu relat&oacute;rio</h3>
-            <p><strong>Relat&oacute;rio Personalizado</strong> &middot; Nome: ${escapeHtml(simulation.name)}</p>
-            <p>Ol&aacute;, ${escapeHtml(simulation.name)}. Com base nos seus gastos atuais, veja uma proje&ccedil;&atilde;o do que esses gastos poderiam representar em pontos durante 12 meses.</p>
+            <p><strong>Relat&oacute;rio Personalizado</strong> &middot; Simulador de pontos RM Milhas</p>
+            <p>Com base nos gastos informados, veja uma proje&ccedil;&atilde;o do que eles poderiam representar em pontos durante 12 meses. Proje&ccedil;&atilde;o com premissas m&eacute;dias &mdash; sem garantia de pontos, economia ou disponibilidade de passagens.</p>
           </div>
           <div class="result-actions">
             <button class="btn-primary" type="button" onclick="saveSimulationPdf()">Salvar em PDF</button>
@@ -3301,6 +3326,30 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
         <p class="destination-note">Valores em pontos s&atilde;o refer&ecirc;ncias para passagens de ida e volta em classe econ&ocirc;mica e podem variar conforme datas e disponibilidade.</p>
         <p class="destination-note">Simula&ccedil;&atilde;o realizada pela RM_MILHAS &middot; Data da simula&ccedil;&atilde;o: ${simulation.generatedAt.toLocaleDateString('pt-BR')} &middot; Cidade / Estado: ${simulation.city ? escapeHtml(simulation.city) : 'n&atilde;o informado'} &middot; Renda mensal: ${BRL_FORMATTER.format(simulation.monthlyIncome)} &middot; Bonifica&ccedil;&atilde;o considerada: 90%</p>
       </div>
+
+      <div class="sim-card sim-contact-card">
+        <h4 class="sim-card-title">Quer orienta&ccedil;&atilde;o sobre o seu resultado?</h4>
+        <p class="sim-card-desc">Deixe nome e WhatsApp s&oacute; se quiser que o Ronaldo analise a sua proje&ccedil;&atilde;o e te chame. Seus dados servem apenas para este atendimento &mdash; voc&ecirc; n&atilde;o entra em nenhuma lista de publicidade. Leia a <a href="/privacy" target="_blank" rel="noopener" style="color:var(--gold);">Pol&iacute;tica de Privacidade</a>.</p>
+        <div class="sim-grid">
+          <div class="sim-field">
+            <label for="simc-name">Nome</label>
+            <div class="sim-input-wrap">
+              <input class="sim-input" id="simc-name" type="text" placeholder="Como devemos te chamar?" autocomplete="name">
+            </div>
+          </div>
+          <div class="sim-field">
+            <label for="simc-whatsapp">WhatsApp</label>
+            <div class="sim-input-wrap">
+              <input class="sim-input" id="simc-whatsapp" type="tel" placeholder="(11) 99999-9999" autocomplete="tel" oninput="this.value=maskWhatsapp(this.value)">
+            </div>
+          </div>
+        </div>
+        <div class="sim-step-controls" style="margin-top:1rem;">
+          <button type="button" class="btn-primary" id="simc-submit" onclick="submitSimContact()">Quero orienta&ccedil;&atilde;o sobre meu resultado</button>
+          <a class="btn-ghost" href="https://wa.me/5511987569836?text=Fiz%20a%20simula%C3%A7%C3%A3o%20de%20pontos%20no%20site%20e%20quero%20orienta%C3%A7%C3%A3o" target="_blank" rel="noopener noreferrer">Prefiro chamar no WhatsApp</a>
+        </div>
+        <span class="sim-error" id="simc-status" role="status" aria-live="polite"></span>
+      </div>
     `;
     result.classList.add('visible');
   }
@@ -3323,7 +3372,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
     if (!currentSimulation) return;
     const oldTitle = document.title;
     document.body.classList.add('printing-report');
-    document.title = `RM_MILHAS - Relatorio Personalizado - ${currentSimulation.name}`;
+    document.title = `RM_MILHAS - Relatorio Personalizado${currentSimulation.name ? ' - ' + currentSimulation.name : ''}`;
     window.print();
     setTimeout(() => {
       document.body.classList.remove('printing-report');
@@ -3399,7 +3448,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
           document.getElementById('sch-goal').value = '';
           document.getElementById('sch-day').selectedIndex = 0;
           document.getElementById('sch-time').selectedIndex = 0;
-          btn.textContent = 'Confirmar agendamento';
+          btn.textContent = 'Solicitar horário';
           btn.disabled = false;
           btn.style.opacity = '1';
         }, 500);
@@ -3407,7 +3456,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
 
     } catch (err) {
       console.error('Erro ao salvar agendamento:', err);
-      btn.textContent = 'Confirmar agendamento';
+      btn.textContent = 'Solicitar horário';
       btn.disabled = false;
       btn.style.opacity = '1';
       // Mesmo com erro no banco, abre o WhatsApp para não perder o lead
@@ -3434,7 +3483,6 @@ document.getElementById('simPrevious').addEventListener('click', () => showSimSt
 document.getElementById('simNext').addEventListener('click', () => showSimStep(activeSimStep + 1));
 document.getElementById('pointsSimulatorForm').addEventListener('submit', event => {
  if (activeSimStep < 2) { event.preventDefault(); event.stopImmediatePropagation(); showSimStep(activeSimStep + 1); return; }
- if (!document.getElementById('sim-name').value.trim() || !document.getElementById('sim-whatsapp').value.trim()) { event.preventDefault(); event.stopImmediatePropagation(); showSimStep(0); document.getElementById('sim-name').focus(); document.getElementById('simStepStatus').textContent = 'Preencha nome e WhatsApp para gerar seu resultado.'; }
 }, true);
 </script>
 </body>
