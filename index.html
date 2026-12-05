@@ -2261,6 +2261,30 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
 [hidden] { display: none !important; }
 @media(max-width: 800px) { .video-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); } .cases-grid { grid-template-columns: 1fr; } .cases-intro { grid-template-columns: 1fr; gap: .5rem; } }
 @media(max-width: 640px) { section { padding: 2.8rem 1.25rem; } .hero { padding: 7rem 1.25rem 2.8rem; } .hero-title { font-size: 3.1rem; } .hero-proof { gap: .4rem; } .hero-actions { gap: .7rem; } .video-gallery { gap: .65rem; } .featured-testimonial { padding: .7rem; } .featured-video { height: 220px; } .featured-testimonial h3 { font-size: 1.15rem; } .cta-section { padding: 3rem 1.25rem; } .sim-progress button { flex: 1; padding: .7rem .4rem; font-size: .72rem; } .sim-card { padding: 1rem; } }
+/* GDA + comparativo */
+.gda-info, .compare { padding: 5rem 2rem; }
+.gda-lead { max-width: 640px; color: var(--cream-dim); }
+.gda-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 2rem 0; }
+.gda-item { border: 1px solid var(--border-soft); padding: 1.2rem 1.1rem; background: rgba(255,255,255,.02); }
+.gda-item h3 { color: var(--gold); font-size: .95rem; margin: 0 0 .4rem; letter-spacing: .04em; }
+.gda-item p { color: var(--cream-dim); font-size: .82rem; margin: 0; line-height: 1.5; }
+.gda-billing { border-left: 2px solid var(--gold); padding: .4rem 0 .4rem 1.2rem; max-width: 640px; }
+.gda-billing h3 { color: var(--gold-light); font-size: 1rem; margin: 0 0 .4rem; }
+.gda-billing p { color: var(--cream-dim); font-size: .85rem; line-height: 1.6; margin: 0; }
+.gda-billing strong { color: var(--cream); }
+.gda-cta { margin-top: 2rem; }
+.compare-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2rem; }
+.compare-card { border: 1px solid var(--border-soft); padding: 1.6rem 1.4rem; background: rgba(255,255,255,.02); display: flex; flex-direction: column; }
+.compare-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; color: var(--gold-light); margin: 0 0 .2rem; }
+.compare-duration { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+.compare-card ul { margin: 0 0 1.2rem 1.1rem; padding: 0; flex: 1; }
+.compare-card li { color: var(--cream-dim); font-size: .84rem; line-height: 1.55; margin-bottom: .5rem; }
+.compare-price { font-size: 1.15rem; color: var(--cream); margin-bottom: 1.1rem; }
+.compare-price span { font-size: .72rem; color: var(--cream-dim); }
+.compare-btn { text-align: center; }
+.compare-note { margin-top: 1.6rem; font-size: .85rem; color: var(--cream-dim); }
+.prod-desc { font-size: .72rem; color: var(--cream-dim); line-height: 1.45; margin: .2rem 0 .5rem; min-height: 2.1em; }
+@media(max-width: 900px) { .compare-grid { grid-template-columns: 1fr; } }
 @media print { body.printing-report .sim-progress, body.printing-report .sim-step-controls, body.printing-report .sim-contact-card { display:none !important; } }
 .sim-premissas { margin-top: 1rem; font-size: .85rem; color: var(--cream-dim); }
 .sim-premissas summary { cursor: pointer; color: var(--gold); }
@@ -2744,22 +2768,95 @@ section { padding: 4rem 2rem; scroll-margin-top: 88px; }
 .prod-more{margin-top:2rem;background:transparent;border:1px solid var(--gold);color:var(--gold);padding:.8rem 2rem;cursor:pointer;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
 .prod-btn{margin-top:auto;text-decoration:none;text-align:center;display:inline-block}
 </style>
-<section class="products" id="produtos" aria-labelledby="prod-title"><h2 id="prod-title">Produtos</h2><p class="prod-sub">Escolha seu produto e parcele no cartão pelo InfinitePay.</p><div class="prod-tabs" role="tablist"><button type="button" class="prod-tab on" data-f="Destaques">Destaques</button><button type="button" class="prod-tab" data-f="Passagens e Cruzeiros">Passagens e Cruzeiros</button><button type="button" class="prod-tab" data-f="GDA">GDA</button><button type="button" class="prod-tab" data-f="Mentorias">Mentorias</button><button type="button" class="prod-tab" data-f="Serviços">Serviços</button></div><div class="prod-grid" id="prodGrid">
-<article class="prod-card" data-cat="Passagens e Cruzeiros"><img class="prod-img" src="assets/produtos/uhu9150-cruzeiros.jpg" alt="Cruzeiros" loading="lazy"><h3>Cruzeiros</h3><div class="prod-price">R$ 1,00</div><p class="prod-note">Parcele no cartão · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/uhu9150-cruzeiros-" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Passagens e Cruzeiros" data-feat="1"><img class="prod-img" src="assets/produtos/mkp5659-cotacao-de-passagens.jpg" alt="Cotação de Passagens" loading="lazy"><h3>Cotação de Passagens</h3><div class="prod-price">12x de R$ 2,59</div><p class="prod-note">ou R$ 25,90 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/mkp5659-cotacao-de-passagens-" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Passagens e Cruzeiros"><img class="prod-img" src="assets/produtos/xce1095-grupo-de-alertas-de-passagens.jpg" alt="Grupo de Alertas" loading="lazy"><h3>Grupo de Alertas</h3><div class="prod-price">12x de R$ 1,59</div><p class="prod-note">ou R$ 15,90 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/xce1095-grupo-de-alertas-de-passagens" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="GDA" data-feat="1"><img class="prod-img" src="assets/produtos/iae0514-gda-mentoria-em-grupo-mensal.jpg" alt="GDA Mensal" loading="lazy"><h3>GDA Mensal</h3><div class="prod-price">12x de R$ 16,80</div><p class="prod-note">ou R$ 168,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/iae0514-gda---mentoria-em-grupo---mensal" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/ifg0464-gda-mentoria-em-grupo-bimestral.jpg" alt="GDA Bimestral" loading="lazy"><h3>GDA Bimestral</h3><div class="prod-price">12x de R$ 30,80</div><p class="prod-note">ou R$ 308,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ifg0464-gda---mentoria-em-grupo---bimestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/rbp6138-gda-mentoria-em-grupo-trimestral.jpg" alt="GDA Trimestral" loading="lazy"><h3>GDA Trimestral</h3><div class="prod-price">12x de R$ 44,80</div><p class="prod-note">ou R$ 448,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/rbp6138-gda---mentoria-em-grupo---trimestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/vru0450-gda-mentoria-em-grupo-semestral.jpg" alt="GDA Semestral" loading="lazy"><h3>GDA Semestral</h3><div class="prod-price">12x de R$ 77,40</div><p class="prod-note">ou R$ 774,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/vru0450-gda---mentoria-em-grupo---semestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="GDA" data-feat="1"><img class="prod-img" src="assets/produtos/cav6425-gda-mentoria-em-grupo-anual.jpg" alt="GDA Anual" loading="lazy"><h3>GDA Anual</h3><div class="prod-price">12x de R$ 139,69</div><p class="prod-note">ou R$ 1.397,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/cav6425-gda---mentoria-em-grupo---anual" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/wpt1467-score-360.jpg" alt="Score 360°" loading="lazy"><h3>Score 360°</h3><div class="prod-price">12x de R$ 149,99</div><p class="prod-note">ou R$ 1.500,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/wpt1467-score-360" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Mentorias" data-feat="1"><img class="prod-img" src="assets/produtos/epc2896-mentoria-gold.jpg" alt="Mentoria Gold" loading="lazy"><h3>Mentoria Gold</h3><div class="prod-price">12x de R$ 199,69</div><p class="prod-note">ou R$ 1.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/epc2896-mentoria-gold" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Mentorias"><img class="prod-img" src="assets/produtos/ctp8255-mentoria-platinum.jpg" alt="Mentoria Platinum" loading="lazy"><h3>Mentoria Platinum</h3><div class="prod-price">12x de R$ 399,67</div><p class="prod-note">ou R$ 3.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ctp8255-mentoria-platinum" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Mentorias"><img class="prod-img" src="assets/produtos/dcm6786-mentoria-black.jpg" alt="Mentoria Black" loading="lazy"><h3>Mentoria Black</h3><div class="prod-price">12x de R$ 599,66</div><p class="prod-note">ou R$ 5.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/dcm6786-mentoria-black" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/fzz7961-consultoria.jpg" alt="Consultoria" loading="lazy"><h3>Consultoria</h3><div class="prod-price">12x de R$ 14,70</div><p class="prod-note">ou R$ 147,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/fzz7961-consultoria" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/ymm9960-gestor-de-milhas.jpg" alt="Gestor de Milhas" loading="lazy"><h3>Gestor de Milhas</h3><div class="prod-price">12x de R$ 999,93</div><p class="prod-note">ou R$ 10.000,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ymm9960-gestor-de-milhas" target="_blank" rel="noopener noreferrer">Comprar</a></article>
-<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/nta9665-concierge-rm.jpg" alt="Concierge RM" loading="lazy"><h3>Concierge RM</h3><div class="prod-price">12x de R$ 49,70</div><p class="prod-note">ou R$ 497,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/nta9665-concierge-rm" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<!-- ══ GDA — GRUPO DE ALERTAS ══════════════════════ -->
+<section class="gda-info" id="gda">
+  <div class="container">
+    <div class="section-eyebrow reveal">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Mentoria em grupo</span>
+    </div>
+    <h2 class="section-title reveal">GDA — <em>Grupo de Alertas</em></h2>
+    <p class="gda-lead reveal">O GDA (Grupo de Alertas) é a mentoria em grupo da RM Milhas. Você recebe as oportunidades em primeira mão e aprende a aproveitar cada uma, sem precisar caçar promoção por conta própria.</p>
+    <div class="gda-grid reveal">
+      <div class="gda-item"><h3>Alertas de passagens</h3><p>Passagens com milhas em promoção, avisadas em tempo real no WhatsApp.</p></div>
+      <div class="gda-item"><h3>Promoções mastigadas</h3><p>Pontos, milhas, cartões e cashback: cada promoção explicada passo a passo.</p></div>
+      <div class="gda-item"><h3>Produtos com desconto</h3><p>Acesso ao grupo de ofertas de produtos selecionados.</p></div>
+      <div class="gda-item"><h3>Tira-dúvidas direto</h3><p>Grupo exclusivo para perguntar diretamente ao Ronaldo.</p></div>
+      <div class="gda-item"><h3>2 calls mensais</h3><p>Encontros ao vivo em grupo para estratégia e dúvidas.</p></div>
+    </div>
+    <div class="gda-billing reveal">
+      <h3>Como funciona o pagamento</h3>
+      <p>Mensal, bimestral, trimestral, semestral e anual são a <strong>duração do seu acesso</strong>, pagas <strong>uma única vez</strong> — não é cobrança recorrente. Se preferir, dá para parcelar esse pagamento único no cartão em até 12x: as parcelas são do pagamento, não uma mensalidade. Ao fim do período, a renovação é sua escolha.</p>
+    </div>
+    <div class="gda-cta reveal">
+      <a href="#produtos" class="btn-primary" onclick="document.querySelector('[data-f=&quot;GDA&quot;]').click()">Ver planos do GDA</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARATIVO DE MENTORIAS ════════════════════ -->
+<section class="compare" id="comparar">
+  <div class="container">
+    <div class="section-eyebrow reveal">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Mentoria individual</span>
+    </div>
+    <h2 class="section-title reveal">Escolha o seu <em>nível de acompanhamento</em></h2>
+    <div class="compare-grid reveal">
+      <div class="compare-card">
+        <h3>Gold</h3>
+        <div class="compare-duration">Plano trimestral</div>
+        <ul>
+          <li>Mentoria individual de milhas, viagens e cartões</li>
+          <li>Estratégia para economizar nas passagens usando milhas e os cartões certos</li>
+        </ul>
+        <div class="compare-price">12x de R$ 199,69<br><span>ou R$ 1.997,00 à vista</span></div>
+        <a class="btn-primary compare-btn" href="https://loja.infinitepay.io/rmsantoss/epc2896-mentoria-gold" target="_blank" rel="noopener noreferrer">Comprar Gold</a>
+      </div>
+      <div class="compare-card">
+        <h3>Platinum</h3>
+        <div class="compare-duration">Plano semestral</div>
+        <ul>
+          <li>6 encontros mensais de estratégia com milhas e cartões</li>
+          <li>Consultoria completa para escolher os melhores clubes de pontos</li>
+          <li>Planejamento personalizado de viagens</li>
+        </ul>
+        <div class="compare-price">12x de R$ 399,67<br><span>ou R$ 3.997,00 à vista</span></div>
+        <a class="btn-primary compare-btn" href="https://loja.infinitepay.io/rmsantoss/ctp8255-mentoria-platinum" target="_blank" rel="noopener noreferrer">Comprar Platinum</a>
+      </div>
+      <div class="compare-card">
+        <h3>Black</h3>
+        <div class="compare-duration">Acompanhamento intensivo</div>
+        <ul>
+          <li>12 encontros mensais de 1h30, com estratégias ajustadas ao seu perfil</li>
+          <li>Consultoria de cartões com atualização constante do mercado</li>
+          <li>Assistência completa de planejamento de viagens</li>
+        </ul>
+        <div class="compare-price">12x de R$ 599,66<br><span>ou R$ 5.997,00 à vista</span></div>
+        <a class="btn-primary compare-btn" href="https://loja.infinitepay.io/rmsantoss/dcm6786-mentoria-black" target="_blank" rel="noopener noreferrer">Comprar Black</a>
+      </div>
+    </div>
+    <p class="compare-note reveal">Em dúvida sobre qual plano combina com você? <a href="https://wa.me/5511987569836?text=Quero%20conhecer%20a%20mentoria%20RM%20Milhas" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:none;">Fale com o Ronaldo no WhatsApp</a> — a escolha final acontece na conversa.</p>
+  </div>
+</section>
+
+<!-- ══ PRODUTOS ════════════════════════════════════ -->
+<section class="products" id="produtos" aria-labelledby="prod-title"><h2 id="prod-title">Produtos</h2><p class="prod-sub">Escolha seu produto e parcele no cartão pelo InfinitePay. Pagamento processado com segurança pela InfinitePay — não temos acesso aos dados do seu cartão.</p><div class="prod-tabs" role="tablist"><button type="button" class="prod-tab on" data-f="Destaques">Destaques</button><button type="button" class="prod-tab" data-f="Passagens e Cruzeiros">Passagens e Cruzeiros</button><button type="button" class="prod-tab" data-f="GDA">GDA</button><button type="button" class="prod-tab" data-f="Mentorias">Mentorias</button><button type="button" class="prod-tab" data-f="Serviços">Serviços</button></div><div class="prod-grid" id="prodGrid">
+<article class="prod-card" data-cat="Passagens e Cruzeiros"><img class="prod-img" src="assets/produtos/uhu9150-cruzeiros.jpg" alt="Cruzeiros" loading="lazy"><h3>Cruzeiros</h3><p class="prod-desc">Também trabalhamos com cruzeiros — solicite sua cotação.</p><div class="prod-price">R$ 1,00</div><p class="prod-note">Parcele no cartão · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/uhu9150-cruzeiros-" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Passagens e Cruzeiros" data-feat="1"><img class="prod-img" src="assets/produtos/mkp5659-cotacao-de-passagens.jpg" alt="Cotação de Passagens" loading="lazy"><h3>Cotação de Passagens</h3><p class="prod-desc">Busca personalizada das melhores tarifas, nacionais e internacionais.</p><div class="prod-price">12x de R$ 2,59</div><p class="prod-note">ou R$ 25,90 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/mkp5659-cotacao-de-passagens-" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Passagens e Cruzeiros"><img class="prod-img" src="assets/produtos/xce1095-grupo-de-alertas-de-passagens.jpg" alt="Grupo de Alertas" loading="lazy"><h3>Grupo de Alertas</h3><p class="prod-desc">Passagens promocionais em tempo real, direto no WhatsApp.</p><div class="prod-price">12x de R$ 1,59</div><p class="prod-note">ou R$ 15,90 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/xce1095-grupo-de-alertas-de-passagens" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="GDA" data-feat="1"><img class="prod-img" src="assets/produtos/iae0514-gda-mentoria-em-grupo-mensal.jpg" alt="GDA Mensal" loading="lazy"><h3>GDA Mensal</h3><p class="prod-desc">Acesso por 1 mês · pagamento único</p><div class="prod-price">12x de R$ 16,80</div><p class="prod-note">ou R$ 168,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/iae0514-gda---mentoria-em-grupo---mensal" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/ifg0464-gda-mentoria-em-grupo-bimestral.jpg" alt="GDA Bimestral" loading="lazy"><h3>GDA Bimestral</h3><p class="prod-desc">Acesso por 2 meses · pagamento único</p><div class="prod-price">12x de R$ 30,80</div><p class="prod-note">ou R$ 308,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ifg0464-gda---mentoria-em-grupo---bimestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/rbp6138-gda-mentoria-em-grupo-trimestral.jpg" alt="GDA Trimestral" loading="lazy"><h3>GDA Trimestral</h3><p class="prod-desc">Acesso por 3 meses · pagamento único</p><div class="prod-price">12x de R$ 44,80</div><p class="prod-note">ou R$ 448,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/rbp6138-gda---mentoria-em-grupo---trimestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="GDA"><img class="prod-img" src="assets/produtos/vru0450-gda-mentoria-em-grupo-semestral.jpg" alt="GDA Semestral" loading="lazy"><h3>GDA Semestral</h3><p class="prod-desc">Acesso por 6 meses · pagamento único</p><div class="prod-price">12x de R$ 77,40</div><p class="prod-note">ou R$ 774,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/vru0450-gda---mentoria-em-grupo---semestral" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="GDA" data-feat="1"><img class="prod-img" src="assets/produtos/cav6425-gda-mentoria-em-grupo-anual.jpg" alt="GDA Anual" loading="lazy"><h3>GDA Anual</h3><p class="prod-desc">Acesso por 12 meses · pagamento único</p><div class="prod-price">12x de R$ 139,69</div><p class="prod-note">ou R$ 1.397,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/cav6425-gda---mentoria-em-grupo---anual" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/wpt1467-score-360.jpg" alt="Score 360°" loading="lazy"><h3>Score 360°</h3><p class="prod-desc">3 meses de acompanhamento para organizar seu crédito e seu relacionamento com os bancos.</p><div class="prod-price">12x de R$ 149,99</div><p class="prod-note">ou R$ 1.500,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/wpt1467-score-360" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Mentorias" data-feat="1"><img class="prod-img" src="assets/produtos/epc2896-mentoria-gold.jpg" alt="Mentoria Gold" loading="lazy"><h3>Mentoria Gold</h3><p class="prod-desc">Plano trimestral — ver comparativo acima.</p><div class="prod-price">12x de R$ 199,69</div><p class="prod-note">ou R$ 1.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/epc2896-mentoria-gold" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Mentorias"><img class="prod-img" src="assets/produtos/ctp8255-mentoria-platinum.jpg" alt="Mentoria Platinum" loading="lazy"><h3>Mentoria Platinum</h3><p class="prod-desc">Plano semestral — ver comparativo acima.</p><div class="prod-price">12x de R$ 399,67</div><p class="prod-note">ou R$ 3.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ctp8255-mentoria-platinum" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Mentorias"><img class="prod-img" src="assets/produtos/dcm6786-mentoria-black.jpg" alt="Mentoria Black" loading="lazy"><h3>Mentoria Black</h3><p class="prod-desc">Acompanhamento intensivo — ver comparativo acima.</p><div class="prod-price">12x de R$ 599,66</div><p class="prod-note">ou R$ 5.997,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/dcm6786-mentoria-black" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/fzz7961-consultoria.jpg" alt="Consultoria" loading="lazy"><h3>Consultoria</h3><p class="prod-desc">1 hora exclusiva: o cartão certo, mais milhas e emissões inteligentes.</p><div class="prod-price">12x de R$ 14,70</div><p class="prod-note">ou R$ 147,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/fzz7961-consultoria" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/ymm9960-gestor-de-milhas.jpg" alt="Gestor de Milhas" loading="lazy"><h3>Gestor de Milhas</h3><p class="prod-desc">Gestão completa das suas milhas, para quem movimenta R$ 15 mil ou mais por mês no cartão.</p><div class="prod-price">12x de R$ 999,93</div><p class="prod-note">ou R$ 10.000,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/ymm9960-gestor-de-milhas" target="_blank" rel="noopener noreferrer">Comprar</a></article>
+<article class="prod-card" data-cat="Serviços"><img class="prod-img" src="assets/produtos/nta9665-concierge-rm.jpg" alt="Concierge RM" loading="lazy"><h3>Concierge RM</h3><p class="prod-desc">Encontramos a melhor emissão para as suas milhas acumuladas.</p><div class="prod-price">12x de R$ 49,70</div><p class="prod-note">ou R$ 497,00 à vista · InfinitePay</p><a class="btn-primary prod-btn" href="https://loja.infinitepay.io/rmsantoss/nta9665-concierge-rm" target="_blank" rel="noopener noreferrer">Comprar</a></article>
 </div><button type="button" class="prod-more" id="prodMore">Ver mais</button><script>
 (function(){var g=document.getElementById('prodGrid'),cs=g.querySelectorAll('.prod-card'),tb=document.querySelectorAll('.prod-tab'),mb=document.getElementById('prodMore'),f='Destaques',all=false;
 function r(){cs.forEach(function(c){var show=f==='Destaques'?(all||c.dataset.feat==='1'):c.dataset.cat===f;c.hidden=!show});
@@ -2791,7 +2888,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
   <div class="cta-content reveal">
     <div class="cta-badge">
       <div class="cta-badge-dot"></div>
-      Vagas limitadas · Atendimento individual
+      Apenas 10 vagas · Atendimento individual
     </div>
     <h2 class="cta-title">
       Seus pontos estão<br>esperando por <em>você</em>
@@ -2876,7 +2973,7 @@ mb.addEventListener('click',function(){all=true;r()});r()})();
       <div id="popupFormState">
         <div class="popup-eyebrow">
           <div class="popup-eyebrow-dot"></div>
-          <span class="popup-eyebrow-text">Vagas limitadas · Atendimento individual</span>
+          <span class="popup-eyebrow-text">Apenas 10 vagas · Atendimento individual</span>
         </div>
 
         <h2 class="popup-title">Agende sua<br><em>sessão estratégica</em></h2>
