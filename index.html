@@ -1,6 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- rm-analytics v1 site=rm-milhas -->
+<script src="https://browser.sentry-cdn.com/10.42.0/bundle.tracing.min.js" integrity="sha384-DIqcfVcfIewrWiNWfVZcGWExO5v673hkkC5ixJnmAprAfJajpUDEAL35QgkOB5gw" crossorigin="anonymous"></script>
+<script>
+(function(){try{if(window.Sentry&&Sentry.init){var integrations=[];try{if(Sentry.browserTracingIntegration)integrations.push(Sentry.browserTracingIntegration());}catch(e){}
+Sentry.init({dsn:'https://7aee11f2b07b929321c6384bfdf5576c@o4512636189081600.ingest.us.sentry.io/4512636318711808',environment:'production',tracesSampleRate:0.1,sendDefaultPii:false,integrations:integrations,initialScope:{tags:{site:'rm-milhas'}},
+beforeBreadcrumb:function(b){try{if(b&&b.category&&b.category.indexOf('ui.')===0)return null;if(b&&b.data){delete b.data.body;delete b.data.request_body;}}catch(e){}return b;},
+beforeSend:function(ev){try{delete ev.user;if(ev.request){delete ev.request.data;delete ev.request.cookies;delete ev.request.headers;}if(ev.extra)ev.extra={};}catch(e){}return ev;}});
+if(Sentry.setTag)Sentry.setTag('site','rm-milhas');}}catch(e){}})();
+</script>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted markUserActivity captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_yz6dATR2PhkkRPQ4Paep7P8CUtikgyXDDqVDyLAT2X4a',{api_host:'https://us.i.posthog.com',defaults:'2026-08-30',person_profiles:'identified_only',disable_session_recording:true,capture_pageview:false,capture_exceptions:false,autocapture:{css_selector_ignorelist:['#lead-form','#lead-form *','#form-whatsapp','#quote-link','input','textarea','select']},loaded:function(ph){try{ph.register({site:'rm-milhas'});ph.capture('$pageview',{site:'rm-milhas'});}catch(e){}}});
+</script>
+<script>
+(function(){
+  var SITE='rm-milhas';
+  function cap(name,props){try{var p={site:SITE,pagina:location.pathname};if(props)for(var k in props)p[k]=props[k];if(window.posthog&&posthog.capture)posthog.capture(name,p);}catch(e){}}
+  function origem(el){try{if(el.id==='form-whatsapp')return 'analise_perfil';var s=el.closest?el.closest('section[id],header,footer,nav,main[id]'):null;if(s)return s.id||s.tagName.toLowerCase();return 'pagina';}catch(e){return 'pagina';}}
+  document.addEventListener('click',function(ev){
+    var a=ev.target&&ev.target.closest?ev.target.closest('a'):null;
+    if(!a)return;
+    var href=a.getAttribute('href')||'';
+    if(href.indexOf('wa.me/')>-1||href.indexOf('api.whatsapp.com')>-1||a.id==='form-whatsapp'){
+      var o=origem(a);
+      cap('whatsapp_click',{origem:o,secao:o,rotulo:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,60)});
+    }
+  },true);
+})();
+</script>
+<!-- /rm-analytics -->
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Mentoria de milhas: aprenda como acumular milhas, usar pontos Livelo e milhas Smiles, escolher o cartão de crédito com milhas e comprar passagem com milhas — inclusive para viajar no Carnaval 2027.">
