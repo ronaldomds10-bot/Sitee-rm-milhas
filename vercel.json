@@ -18,7 +18,7 @@
   ],
   "rewrites": [
     {
-      "source": "/api/:path*",
+      "source": "/api/:path((?!jornada(?:/|$)).*)",
       "destination": "https://rmmilhas-m7esoy93s-ronaldomds10-2746s-projects.vercel.app/api/:path*"
     }
   ]
